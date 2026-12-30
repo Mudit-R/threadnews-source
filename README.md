@@ -1,5 +1,13 @@
 # ThreadNews
 
+**[Build a free topic brief](https://threadnews.online/brief?via=github)** · [Compare reporting](https://threadnews.online/?via=github) · [Subscribe to the free RSS feed](https://threadnews.online/feed.xml)
+
+Researching a company, a market or a policy change? Search a phrase like *interest rates*, filter by publisher and select the reporting you want to keep. Download a Markdown reading list with headlines, dates and links for your next memo, class or newsletter. The recent edition is free and works without an account.
+
+[Supporter membership](https://threadnews.online/pricing?via=github) extends search to up to 120 days of coverage and tracks unread updates on followed stories. Plans renew at **US$2 monthly or US$20 yearly** through PayPal until cancelled. Publisher paywalls still apply.
+
+## Explore the live product
+
 [Live site](https://threadnews.online) · [Ask ThreadNews](https://threadnews.online/ask) · [Timelines](https://threadnews.online/threads) · [G20 economy](https://threadnews.online/economy)
 
 ThreadNews turns a live news feed into a source-linked research tool. It collects current reporting, follows selected events across years, and charts official G20 economic series. Ask ThreadNews connects those records so readers can check the evidence behind an answer.
@@ -15,7 +23,7 @@ flowchart LR
   Claims --> Reader
 ~~~
 
-Open a recent article and expand **Compare coverage** to view similar reporting, shared headline terms, and original source links. The feature uses a lazy-loaded React and TypeScript panel, an indexed D1 query, and a Python-trained headline matcher. [Implementation and reproducible benchmark](docs/COVERAGE_COMPARISON.md).
+Open a recent article and check **Compare coverage** for similar reporting, shared headline terms, and original source links. The feature uses a lazy-loaded React and TypeScript panel, an indexed D1 query, and a Python-trained headline matcher. [Implementation and reproducible benchmark](docs/COVERAGE_COMPARISON.md).
 
 ## Architecture
 
